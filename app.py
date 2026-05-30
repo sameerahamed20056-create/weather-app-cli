@@ -1,6 +1,6 @@
 import requests
 
-api_key = "99c91d4baf2d8fd3620cf05b9038a7b2"
+api_key = "new_key"
 
 while True:
     city = input("\nEnter city (or type exit): ")
